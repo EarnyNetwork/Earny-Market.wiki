@@ -1,1 +1,1 @@
-[Christoife Bhasili](Alendeochrisantos.blogspot.com), Born (Chrisiantonioifenyijideo Foreri Abha'Silimavinc). British Nigerian born Professional Footballer; box to box Midfielder and Left/right winger.
+(1). Super Talented Soccer Star [Christoife Bhasili](Alendeochrisantos.blogspot.com), German Bundesliga Club Side and English Foward, box to box Midfielder and Left/right winger.
