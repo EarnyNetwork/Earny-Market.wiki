@@ -1,1 +1,1 @@
-(1). Super Talented Soccer Star [Christoife Bhasili](ChristoifeBhasili.blogspot.com), German Bundesliga Club Side and English Foward, box to box Midfielder and Left/right winger.
+(1). Super Talented Soccer Star [Christoife Bhasili](ChristoifeBhasili.blogspot.com), Spanish Laliga Club Side Loanee and English Foward, box to box Midfielder and Left/right winger. Anticipated for a move to German Bundesliga Club Side.
